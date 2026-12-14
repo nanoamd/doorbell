@@ -1,0 +1,149 @@
+---
+/**
+ * The privacy page's text in English. src/pages/privacy.astro renders the
+ * file named after the site's language, with what it needs to know about the
+ * site: the host, the email address, whether WhatsApp is on and whether the
+ * light/dark choice is stored. Translate this file to
+ * src/i18n/privacy/<code>.astro for another language.
+ *
+ * Written for a UK sole trader under UK GDPR. Before launch: add the ICO
+ * registration number, the trading address and the real email in
+ * site.config.ts, and check every section still matches how the site works.
+ */
+import siteConfig from '@/config/site.config';
+import { newsletter } from '@/config/theme.config';
+import { darkOnly } from '@/config/theme.config';
+
+interface Props {
+  /** The host's name: Vercel, Netlify or Cloudflare. */
+  host: string;
+}
+
+const { host } = Astro.props;
+const mail = `mailto:${siteConfig.email}`;
+---
+
+<p>
+  This page explains what personal data this website collects, why, and what happens to it. We
+  only use the data we need to answer you and to run the website, and we never sell it.
+</p>
+
+<h2>Who we are</h2>
+<p>
+  This website is run by {siteConfig.name}, part of Strata HQ. {siteConfig.name} and Strata HQ
+  are trading names of a UK sole trader, who is responsible for the personal data described on
+  this page (the "data controller" under the UK GDPR).
+</p>
+<p>Email: <a href={mail}>{siteConfig.email}</a></p>
+
+<h2>The contact form</h2>
+<p>
+  When you send a message with the contact form, we receive your name, your email address, the
+  subject if you fill it in, and your message. The form sends it to our inbox as an email,
+  through the email service Resend. It isn't stored in a database on this website. We use it
+  only to read your message and answer you.
+</p>
+<p>Legal basis: our legitimate interest in answering the messages people send us.</p>
+
+{
+  newsletter.show && (
+    <>
+      <h2>The newsletter</h2>
+      <p>
+        If you subscribe, we receive your email address. You first get an email with a link to
+        confirm, and only then is your address added to our list, kept at the email service
+        Resend. We use it only to email you when we publish something new. You can unsubscribe
+        at any time with the link in every email.
+      </p>
+      <p>Legal basis: your consent, which you give by confirming your subscription.</p>
+    </>
+  )
+}
+
+<h2>Email{siteConfig.whatsapp ? ' and WhatsApp' : ''}</h2>
+<p>
+  If you email us{siteConfig.whatsapp ? ' or send us a WhatsApp message' : ''}, we receive what you
+  send, together with your email address{siteConfig.whatsapp ? ' or phone number' : ''}, and use
+  it only to answer you.
+</p>
+
+<h2>If you become a customer</h2>
+<p>
+  We keep what we need to deliver your order and to invoice you: your name, business details,
+  contact details and our correspondence. Payments are handled by Stripe; your card details
+  never reach us. We keep order and invoice records for as long as UK tax law requires.
+</p>
+<p>Legal basis: performing our contract with you, and our legal obligations.</p>
+
+<h2>Visits</h2>
+<p>
+  This website doesn't use analytics. It doesn't count or follow visitors, and there are no
+  advertising or social media trackers on it.
+</p>
+
+<h2>Hosting</h2>
+<p>
+  This website is hosted by {host}. Like every host, {host} processes technical data, such as
+  IP addresses and browser information, in its server logs, to deliver the website securely.
+</p>
+<p>Legal basis: our legitimate interest in running a secure website.</p>
+
+<h2>Cookies and storage</h2>
+{
+  darkOnly ? (
+    <p>This website sets no cookies and stores nothing in your browser.</p>
+  ) : (
+    <p>
+      This website sets no cookies. If you choose light or dark mode, your browser remembers the
+      choice in its local storage. It stays on your device and isn't sent to us.
+    </p>
+  )
+}
+<p>The fonts are served from this website itself, so loading a page doesn't contact a font service.</p>
+
+<h2>Who receives your data</h2>
+<p>We share personal data only with the services needed to run this website and our business:</p>
+<ul>
+  <li><strong>{host}</strong>: hosting the website</li>
+  <li><strong>Resend</strong>: delivering contact form messages</li>
+  <li><strong>Stripe</strong>: taking payments, if you become a customer</li>
+</ul>
+<p>
+  Some of these are based in the United States. Where data leaves the UK, it's protected by
+  appropriate safeguards, such as the UK Extension to the EU–US Data Privacy Framework or the
+  UK's International Data Transfer Addendum. We never sell personal data or share it for
+  advertising.
+</p>
+
+<h2>How long we keep it</h2>
+<p>
+  Messages are kept as long as we need them to answer you. Customer records are kept as long as
+  UK tax law requires, then deleted.
+</p>
+
+<h2>Your rights</h2>
+<p>Under the UK GDPR you have the right to:</p>
+<ul>
+  <li>see the personal data we hold about you;</li>
+  <li>have it corrected;</li>
+  <li>have it deleted;</li>
+  <li>limit or object to how we use it;</li>
+  <li>receive it in a format you can take elsewhere.</li>
+</ul>
+<p>
+  To use any of these rights, email us at <a href={mail}>{siteConfig.email}</a>. You can also
+  complain to the Information Commissioner's Office, the <a
+    href="https://ico.org.uk/make-a-complaint/"
+    target="_blank"
+    rel="noopener noreferrer">ICO</a
+  >.
+</p>
+
+<h2>Security</h2>
+<p>All traffic to this website is encrypted (HTTPS).</p>
+
+<h2>Changes</h2>
+<p>
+  When the website or the services it uses change, we update this page. The date at the top
+  shows when it last changed.
+</p>
