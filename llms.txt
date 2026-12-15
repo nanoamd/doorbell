@@ -1,0 +1,26 @@
+# Launch Window
+
+> Launch Window builds professional websites, online shops and digital services for businesses and individuals, at fixed prices. Part of Strata HQ.
+
+## Pages
+
+- [Home](https://example.com/): Fixed-price websites, shops and online services for businesses and individuals. Every order gets a launch window: the date your site goes live, agreed before we start.
+- [About](https://example.com/about/): About Launch Window, a UK web studio and part of Strata HQ.
+- [Work](https://example.com/projects/): Websites and shops by Launch Window.
+- [Guides](https://example.com/blog/): Guides to getting a business online, by Launch Window.
+- [Contact](https://example.com/contact/): Contact Launch Window about a website, shop or online service.
+
+## Projects
+
+- [Ugly Puffs](https://example.com/projects/ugly-puffs/): A playful gift shop that turns any photo of a pet or a person into a pillow.
+- [Strata](https://example.com/projects/strata/): A guide to AI tools for business, with a page for each industry, comparisons and plain-English articles.
+
+## Blog
+
+- [How much does a small business website cost in the UK?](https://example.com/blog/website-cost-uk/): What you'll actually pay for a website in the UK, from do-it-yourself builders to agencies, and the running costs nobody mentions up front.
+- [What to send your web designer before they start](https://example.com/blog/before-you-start/): A short checklist of everything a web designer needs from you, so your site goes live on time and says the right things.
+
+## Contact
+
+- Email: hello@example.com
+- Based in: United Kingdom

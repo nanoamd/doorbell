@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Launch Window</title>
+    <description>Launch Window builds professional websites, online shops and digital services for businesses and individuals, at fixed prices. Part of Strata HQ.</description>
+    <link>https://orbit.hansmartens.dev</link>
+    <atom:link href="https://orbit.hansmartens.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Tue, 15 Dec 2026 21:57:39 GMT</lastBuildDate>
+    <item>
+      <title>How much does a small business website cost in the UK?</title>
+      <link>https://orbit.hansmartens.dev/blog/website-cost-uk/</link>
+      <guid>https://orbit.hansmartens.dev/blog/website-cost-uk/</guid>
+      <description>What you&apos;ll actually pay for a website in the UK, from do-it-yourself builders to agencies, and the running costs nobody mentions up front.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <author>Launch Window</author>
+      <category>Pricing</category>
+        <category>Small business</category>
+    </item>
+    <item>
+      <title>What to send your web designer before they start</title>
+      <link>https://orbit.hansmartens.dev/blog/before-you-start/</link>
+      <guid>https://orbit.hansmartens.dev/blog/before-you-start/</guid>
+      <description>A short checklist of everything a web designer needs from you, so your site goes live on time and says the right things.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <author>Launch Window</author>
+      <category>Getting started</category>
+        <category>Small business</category>
+    </item>
+  </channel>
+</rss>
